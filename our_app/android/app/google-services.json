@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "898649103715",
+    "project_id": "somtalent-app",
+    "storage_bucket": "somtalent-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898649103715:android:71e5e00d466c0bafb90756",
+        "android_client_info": {
+          "package_name": "com.example.our_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "898649103715-5rijvk70rgqkgj2utf69rmu047jiv2o2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKh3Il9fsyFGoRFA5sQuvEsFvVWgIC0i0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "898649103715-5rijvk70rgqkgj2utf69rmu047jiv2o2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
